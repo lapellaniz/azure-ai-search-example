@@ -1,0 +1,536 @@
+[
+    {
+        "questionId": "Q01",
+        "questionText": "Personal grooming (shaving, oral care, hair and skin routine, nail trimming): ADL/IADL evaluation notes",
+        "answerType": "multiple_choice",
+        "format": "NCQA-D3"
+    },
+    {
+        "questionId": "Q02",
+        "questionText": "On average, how many times per week do you exercise?",
+        "answerType": "single_choice",
+        "format": "NCQA-D9"
+    },
+    {
+        "questionId": "Q03",
+        "questionText": "Have you been hurt by anyone?",
+        "answerType": "text",
+        "format": ""
+    },
+    {
+        "questionId": "Q04",
+        "questionText": "Are you experiencing pain beyond your usual aches and pains?",
+        "answerType": "single_choice",
+        "format": ""
+    },
+    {
+        "questionId": "Q05",
+        "questionText": "Do you have dependable transportation available?",
+        "answerType": "single_choice",
+        "format": ""
+    },
+    {
+        "questionId": "Q06",
+        "questionText": "Are additional specialists required to manage your care needs?",
+        "answerType": "single_choice",
+        "format": ""
+    },
+    {
+        "questionId": "Q07",
+        "questionText": "Are you experiencing poor appetite or overeating?",
+        "answerType": "single_choice",
+        "format": "NCQA-D5"
+    },
+    {
+        "questionId": "Q08",
+        "questionText": "What is your current employment status?",
+        "answerType": "multiple_choice",
+        "format": ""
+    },
+    {
+        "questionId": "Q09",
+        "questionText": "Do you have difficulty seeing or any vision impairment?",
+        "answerType": "single_choice",
+        "format": ""
+    },
+    {
+        "questionId": "Q10",
+        "questionText": "Medication comments",
+        "answerType": "text",
+        "format": ""
+    },
+    {
+        "questionId": "Q11",
+        "questionText": "Caregiver: would you like information about community supports for caregiver stress?",
+        "answerType": "single_choice",
+        "format": "H13"
+    },
+    {
+        "questionId": "Q12",
+        "questionText": "Do you have difficulty taking a bath or shower?",
+        "answerType": "single_choice",
+        "format": "H3"
+    },
+    {
+        "questionId": "Q13",
+        "questionText": "Which personal care services is the member currently receiving?",
+        "answerType": "single_choice",
+        "format": "H3"
+    },
+    {
+        "questionId": "Q14",
+        "questionText": "Do you have trouble walking on your own, or if wheelchair-bound, propelling yourself?",
+        "answerType": "single_choice",
+        "format": "H3"
+    },
+    {
+        "questionId": "Q15",
+        "questionText": "Are you able to clean your home (sweep, dust, wash dishes, vacuum)?",
+        "answerType": "single_choice",
+        "format": "H4"
+    },
+    {
+        "questionId": "Q16",
+        "questionText": "Can you do your own laundry?",
+        "answerType": "single_choice",
+        "format": "H4"
+    },
+    {
+        "questionId": "Q17",
+        "questionText": "Do you require an escort for appointments?",
+        "answerType": "single_choice",
+        "format": "H4"
+    },
+    {
+        "questionId": "Q18",
+        "questionText": "Are you able to do your own shopping?",
+        "answerType": "single_choice",
+        "format": "H4"
+    },
+    {
+        "questionId": "Q19",
+        "questionText": "Can you manage and take your medications independently?",
+        "answerType": "single_choice",
+        "format": "H4"
+    },
+    {
+        "questionId": "Q20",
+        "questionText": "Based on observation, does the member appear able to make decisions independently?",
+        "answerType": "single_choice",
+        "format": "H6"
+    },
+    {
+        "questionId": "Q21",
+        "questionText": "Does the client appear to have short-term memory impairment based on observation?",
+        "answerType": "single_choice",
+        "format": "H6"
+    },
+    {
+        "questionId": "Q22",
+        "questionText": "Have you shared your wishes with family, caregiver, or provider?",
+        "answerType": "single_choice",
+        "format": "K5"
+    },
+    {
+        "questionId": "Q23",
+        "questionText": "Would you be interested in receiving life-planning information to review?",
+        "answerType": "single_choice",
+        "format": "K5"
+    },
+    {
+        "questionId": "Q24",
+        "questionText": "Thank you for sharing. Is there any other information about these areas we did not cover that you would like to share?",
+        "answerType": "single_choice",
+        "format": "K5"
+    },
+    {
+        "questionId": "Q25",
+        "questionText": "Have member program services, program limits, and rights/responsibilities been reviewed?",
+        "answerType": "single_choice",
+        "format": "H3"
+    },
+    {
+        "questionId": "Q26",
+        "questionText": "Does the member know how to reach the care manager and access after-hours help?",
+        "answerType": "single_choice",
+        "format": "H3"
+    },
+    {
+        "questionId": "Q27",
+        "questionText": "Describe the follow-up schedule discussed and agreed upon with the member or legal representative.",
+        "answerType": "single_choice",
+        "format": "K9"
+    },
+    {
+        "questionId": "Q28",
+        "questionText": "Over the past two weeks, how often have you felt little interest or pleasure in doing things?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q29",
+        "questionText": "Over the past two weeks, how often have you felt down, depressed, or hopeless?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q30",
+        "questionText": "Have you been more irritable, grouchy, or angry than usual?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q31",
+        "questionText": "Have you had trouble falling asleep, staying asleep, or sleeping too much?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q32",
+        "questionText": "Sleeping less than usual but still feeling a lot of energy?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q33",
+        "questionText": "Have you been feeling tired or having little energy?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q34",
+        "questionText": "Have you been starting many more projects than usual or taking riskier actions than usual?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q35",
+        "questionText": "Have you been feeling nervous, anxious, frightened, worried, or on edge?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q36",
+        "questionText": "Are you experiencing poor appetite or overeating?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q37",
+        "questionText": "Have you been feeling bad about yourself or like you've let yourself or your family down?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q38",
+        "questionText": "Do you have trouble concentrating on things like reading or watching TV?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q39",
+        "questionText": "Are you moving/speaking noticeably more slowly, or more fidgety/restless than usual?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q40",
+        "questionText": "Is this treatment meeting your needs and proving helpful?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q41",
+        "questionText": "Do you have a plan to continue your care in the event of a disaster (hurricane, tornado, flood, fire, snow)?",
+        "answerType": "single_choice",
+        "format": "K11"
+    },
+    {
+        "questionId": "Q42",
+        "questionText": "How many servings of fruits and vegetables do you typically have each day?",
+        "answerType": "single_choice",
+        "format": "H9"
+    },
+    {
+        "questionId": "Q43",
+        "questionText": "How confident are you that you can reach your nutrition and exercise goals?",
+        "answerType": "single_choice",
+        "format": "H9"
+    },
+    {
+        "questionId": "Q44",
+        "questionText": "Are you independent in eating/feeding (able to feed yourself or manage tube feeding without assistance)?",
+        "answerType": "single_choice",
+        "format": "H3"
+    },
+    {
+        "questionId": "Q45",
+        "questionText": "Can you shave, brush your teeth, and wash/comb your hair independently?",
+        "answerType": "single_choice",
+        "format": "H3"
+    },
+    {
+        "questionId": "Q46",
+        "questionText": "Do you currently smoke, vape, or use tobacco or marijuana?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q47",
+        "questionText": "In the past year, how often have you used recreational drugs or prescription meds for non-medical reasons?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q48",
+        "questionText": "What is your preferred language for communication?",
+        "answerType": "single_choice",
+        "format": "H10"
+    },
+    {
+        "questionId": "Q49",
+        "questionText": "Do you have any hearing difficulty or impairment?",
+        "answerType": "single_choice",
+        "format": "H11"
+    },
+    {
+        "questionId": "Q50",
+        "questionText": "Do aspects like race, ethnicity, gender, sexual identity, culture, or religion impact your health or access to care?",
+        "answerType": "single_choice",
+        "format": "H10"
+    },
+    {
+        "questionId": "Q51",
+        "questionText": "How would you describe your relationship status? (Select all that apply.)",
+        "answerType": "single_choice",
+        "format": "H10"
+    },
+    {
+        "questionId": "Q52",
+        "questionText": "Do you have difficulty seeing or a vision impairment?",
+        "answerType": "single_choice",
+        "format": "H11"
+    },
+    {
+        "questionId": "Q53",
+        "questionText": "Compared to others your age, how would you rate your health?",
+        "answerType": "single_choice",
+        "format": "H1"
+    },
+    {
+        "questionId": "Q54",
+        "questionText": "Do you need additional specialists to manage your care needs?",
+        "answerType": "single_choice",
+        "format": "H1"
+    },
+    {
+        "questionId": "Q55",
+        "questionText": "Do you have any dental concerns?",
+        "answerType": "single_choice",
+        "format": "H1"
+    },
+    {
+        "questionId": "Q56",
+        "questionText": "How many different medications (prescription and OTC) do you take each day?",
+        "answerType": "single_choice",
+        "format": "H1"
+    },
+    {
+        "questionId": "Q57",
+        "questionText": "How consistently do you take the medications you mentioned as prescribed?",
+        "answerType": "single_choice",
+        "format": "H2"
+    },
+    {
+        "questionId": "Q58",
+        "questionText": "In the last year, how many times did you have an overnight hospital stay?",
+        "answerType": "single_choice",
+        "format": "H2"
+    },
+    {
+        "questionId": "Q59",
+        "questionText": "In the past year, have you gone to the emergency room but were not admitted?",
+        "answerType": "single_choice",
+        "format": "H2"
+    },
+    {
+        "questionId": "Q60",
+        "questionText": "Have you heard things others couldn't hear, such as voices when no one is around?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q61",
+        "questionText": "Have you felt that someone could hear your thoughts, or that you could hear another person's thoughts?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q62",
+        "questionText": "Have you had thoughts of harming yourself or suicide?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q63",
+        "questionText": "Have you ever or are you currently receiving mental health counseling or treatment (counseling, medication, program)?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q64",
+        "questionText": "How often do you have a drink containing alcohol? (AUDIT-C)",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q65",
+        "questionText": "How many standard drinks do you have on a typical day? (AUDIT-C)",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q66",
+        "questionText": "How often do you have six or more drinks on one occasion? (AUDIT-C)",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q67",
+        "questionText": "Do you require special assistance with transportation?",
+        "answerType": "single_choice",
+        "format": "H7"
+    },
+    {
+        "questionId": "Q68",
+        "questionText": "Have you served in the U.S. Armed Forces?",
+        "answerType": "single_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q69",
+        "questionText": "How often per week do you typically exercise?",
+        "answerType": "single_choice",
+        "format": "H9"
+    },
+    {
+        "questionId": "Q70",
+        "questionText": "Regarding your primary caregiver(s), are they available when needed and do they have the skills to provide appropriate support?",
+        "answerType": "single_choice",
+        "format": "H13"
+    },
+    {
+        "questionId": "Q71",
+        "questionText": "Are you able to dress yourself?",
+        "answerType": "single_choice",
+        "format": "H3"
+    },
+    {
+        "questionId": "Q72",
+        "questionText": "Can you prepare your own meals?",
+        "answerType": "single_choice",
+        "format": "H4"
+    },
+    {
+        "questionId": "Q73",
+        "questionText": "Care manager: who is answering or assisting with completing this assessment?",
+        "answerType": "multiple_choice",
+        "format": ""
+    },
+    {
+        "questionId": "Q74",
+        "questionText": "Do you currently use any of the following medical equipment to support your care? (Select all that apply.)",
+        "answerType": "multiple_choice",
+        "format": "H2"
+    },
+    {
+        "questionId": "Q75",
+        "questionText": "Does your physical environment include any of the following risks or hazards?",
+        "answerType": "multiple_choice",
+        "format": "H12"
+    },
+    {
+        "questionId": "Q76",
+        "questionText": "BMI calculation",
+        "answerType": "multiple_choice",
+        "format": "H5"
+    },
+    {
+        "questionId": "Q77",
+        "questionText": "Life care planning: have you completed any of the following documents? (Check all that apply.)",
+        "answerType": "multiple_choice",
+        "format": "K5"
+    },
+    {
+        "questionId": "Q78",
+        "questionText": "What is your preferred way for us to contact or interact with you? (Select all that apply.)",
+        "answerType": "multiple_choice",
+        "format": "K6"
+    },
+    {
+        "questionId": "Q79",
+        "questionText": "Have you received any of these preventive services? For each service, mark yes, no, or N/A based on age and gender.",
+        "answerType": "multiple_choice",
+        "format": "H1"
+    },
+    {
+        "questionId": "Q80",
+        "questionText": "Which option best matches how you define your race? (No wrong answer.) Select all that apply.",
+        "answerType": "multiple_choice",
+        "format": "H10"
+    },
+    {
+        "questionId": "Q81",
+        "questionText": "Have you experienced any of the following due to your caregiver responsibilities? (Select all that apply.)",
+        "answerType": "multiple_choice",
+        "format": "H13"
+    },
+    {
+        "questionId": "Q82",
+        "questionText": "Please explain.",
+        "answerType": "text",
+        "format": ""
+    },
+    {
+        "questionId": "Q83",
+        "questionText": "How would you prefer to be addressed (salutation or nickname)?",
+        "answerType": "text",
+        "format": ""
+    },
+    {
+        "questionId": "Q84",
+        "questionText": "Why did you choose this option?",
+        "answerType": "text",
+        "format": "H1"
+    },
+    {
+        "questionId": "Q85",
+        "questionText": "How would you describe your strengths and goals?",
+        "answerType": "text",
+        "format": "K2"
+    },
+    {
+        "questionId": "Q86",
+        "questionText": "Please describe your significant past medical history, including hospitalizations, surgeries, scheduled procedures, major illnesses, treatment history, and past medications.",
+        "answerType": "text",
+        "format": "H2"
+    },
+    {
+        "questionId": "Q87",
+        "questionText": "Describe the member's overall SDOH needs and how they will be addressed.",
+        "answerType": "text",
+        "format": "H7"
+    },
+    {
+        "questionId": "Q88",
+        "questionText": "Care manager: based on your assessment, describe current and available community resources that could meet unmet care needs, or indicate none are needed (NCQA CCM PHM D10).",
+        "answerType": "text",
+        "format": "H15"
+    },
+    {
+        "questionId": "Q89",
+        "questionText": "If you were bothered by any of the prior problems, how much have they interfered with work, home tasks, or getting along with others?",
+        "answerType": "text",
+        "format": "H5"
+    }
+]

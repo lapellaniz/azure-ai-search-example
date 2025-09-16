@@ -1,0 +1,22 @@
+{
+    "@odata.context": "https://srch-uhg-search-eus2-poc.search.windows.net/$metadata#datasources/$entity",
+    "name": "questions-stauhgsearcheus2poc",
+    "description": null,
+    "type": "azureblob",
+    "subtype": null,
+    "indexerPermissionOptions": [],
+    "credentials": {
+        "connectionString": "ResourceId=/subscriptions/be405f0f-47c8-4031-a383-9f3b11bd70f8/resourceGroups/rg-uhg-search-eus2-poc/providers/Microsoft.Storage/storageAccounts/stauhgsearcheus2poc;"
+    },
+    "container": {
+        "name": "questions",
+        "query": null
+    },
+    "dataChangeDetectionPolicy": null,
+    "dataDeletionDetectionPolicy": null,
+    "encryptionKey": null,
+    "identity": {
+        "@odata.type": "#Microsoft.Azure.Search.DataUserAssignedIdentity",
+        "userAssignedIdentity": "/subscriptions/be405f0f-47c8-4031-a383-9f3b11bd70f8/resourcegroups/rg-uhg-search-eus2-poc/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-ugh-searc-eus2-poc"
+    }
+}

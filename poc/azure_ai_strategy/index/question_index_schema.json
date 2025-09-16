@@ -1,0 +1,106 @@
+{
+    "name": "__SEARCH_INDEX_NAME_QUESTIONS__",
+    "fields": [
+        {
+            "name": "questionId",
+            "type": "Edm.String",
+            "key": true,
+            "filterable": true,
+            "searchable": false,
+            "retrievable": true
+        },
+        {
+            "name": "questionText",
+            "type": "Edm.String",
+            "searchable": true,
+            "filterable": true,
+            "sortable": true,
+            "retrievable": true
+        },
+        {
+            "name": "promptId",
+            "type": "Edm.String",
+            "filterable": true,
+            "searchable": false,
+            "retrievable": true
+        },
+        {
+            "name": "answerType",
+            "type": "Edm.String",
+            "filterable": true,
+            "searchable": false
+        },
+        {
+            "name": "format",
+            "type": "Edm.String",
+            "filterable": true,
+            "searchable": false
+        },
+        {
+            "name": "questionTextVector",
+            "type": "Collection(Edm.Single)",
+            "searchable": true,
+            "retrievable": false,
+            "stored": false,
+            "filterable": false,
+            "facetable": false,
+            "sortable": false,
+            "dimensions": 1536,
+            "vectorSearchProfile": "vector-profile-01"
+        },
+        {
+            "name": "category",
+            "type": "Edm.String",
+            "filterable": true,
+            "searchable": true,
+            "facetable": true,
+            "sortable": true
+        },
+        {
+            "name": "tags",
+            "type": "Collection(Edm.String)",
+            "filterable": true,
+            "searchable": true,
+            "facetable": true
+        },
+        {
+            "name": "normalizedText",
+            "type": "Edm.String",
+            "searchable": true,
+            "retrievable": false
+        }
+    ],
+    "vectorSearch": {
+        "algorithms": [
+            {
+                "name": "hnsw-01",
+                "kind": "hnsw",
+                "hnswParameters": {
+                    "m": 4,
+                    "efConstruction": 400,
+                    "efSearch": 500,
+                    "metric": "cosine"
+                }
+            }
+        ],
+        "profiles": [
+            {
+                "name": "vector-profile-01",
+                "algorithm": "hnsw-01",
+                "vectorizer": "openai_vectorizer"
+            }
+        ],
+        "vectorizers": [
+            {
+                "name": "openai_vectorizer",
+                "kind": "azureOpenAI",
+                "azureOpenAIParameters": {
+                    "resourceUri": "__AZURE_OPENAI_ENDPOINT__",
+                    "deploymentId": "__AZURE_OPENAI_DEPLOYMENT__",
+                    "modelName": "__AZURE_OPENAI_DEPLOYMENT_MODEL__",
+                    "apiKey": "__AZURE_OPENAI_API_KEY__"
+                }
+            }
+        ]
+    }
+}

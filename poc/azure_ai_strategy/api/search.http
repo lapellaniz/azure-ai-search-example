@@ -1,0 +1,16 @@
+@url = http://127.0.0.1:8081
+@integrated = true
+### Search query with prompt
+# @prompt prompt_search_query
+GET {{url}}/search?query={{prompt_search_query}}&integrated={{integrated}} HTTP/1.1
+Accept: application/json
+
+### Search query 01
+@search_query_01 = "Do you own a car?"
+GET {{url}}/search?query={{search_query_01}}&integrated={{integrated}} HTTP/1.1
+Accept: application/json
+
+### Search query 02
+@search_query_02 = "Do you feel safe at home?"
+GET {{url}}/search?query={{search_query_02}}&integrated={{integrated}} HTTP/1.1
+Accept: application/json
